@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" parallel="true" thread-count="4"
+          name="C:/Users/acer/IdeaProjects/Live Automation Project/target/generated-test-sources" >
+
+<!--        <classes/>-->
+        <classes>
+            <class name="Basetest.BaseTestConnect"/>
+            <class name="testcases.Campos2025Test"/>
+
+            <class name="testcases.FavouritesTest"/>
+            <class name="testcases.ForgotPasswordTest"/>
+            <class name="testcases.HomeTest"/>
+            <class name="testcases.LoginTest"/>
+
+
+        </classes>
+    </test>
+</suite>
